@@ -1,13 +1,15 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Explore La Tajori's statement necklaces and earrings."><title>La Tajori | The Occasion Edit</title><link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script><style>
-.survey{padding:clamp(30px,7vw,100px);background:#f1e8d9;scroll-margin-top:20px}
+.survey{padding:clamp(30px,7vw,100px);background:#f1e8d9;scroll-margin-top:20px}.survey [hidden]{display:none!important}
 .survey-intro{display:grid;grid-template-columns:minmax(170px,300px) minmax(0,550px);gap:clamp(22px,6vw,90px);align-items:center;justify-content:center}
-.survey figure{overflow:hidden;aspect-ratio:1/1}.survey figure img{width:100%;height:100%;object-fit:cover;object-position:center 55%;transition:transform .65s}.survey figure:hover img{transform:scale(1.06)}
-.survey h2{font-size:clamp(34px,5vw,67px);margin:.2em 0 .35em}.survey p{margin:10px 0 16px}.survey summary{cursor:pointer;list-style:none;background:#173e32;color:white}.survey summary::-webkit-details-marker{display:none}
-.survey details[open] summary span{transform:rotate(180deg)}.survey summary span{transition:transform .25s}.survey iframe{display:block;width:100%;max-width:790px;height:1870px;border:0;margin:28px auto 0;background:#fff;border-radius:8px}
-.survey #survey-frame:not([hidden]){animation:rise .45s both}
+.survey figure{overflow:hidden;aspect-ratio:1}.survey figure img{width:100%;height:100%;object-fit:cover;object-position:center 55%;transition:transform .65s}.survey figure:hover img{transform:scale(1.06)}
+.survey h2{font-size:clamp(34px,5vw,67px);margin:.2em 0 .35em}.survey p{margin:10px 0 16px}.survey .button,#survey-next,#survey-copy{background:#173e32;color:#fff}.survey .button:hover,#survey-next:hover,#survey-copy:hover{background:#285a49;color:#fff}
+.survey-card{max-width:720px;margin:36px auto 0;padding:clamp(18px,4vw,46px);background:#fbf6ed;border:1px solid #e1d7c6;scroll-margin-top:16px;animation:rise .44s both}.survey-progress{display:flex;align-items:center;gap:18px;margin-bottom:24px}.survey-progress span{white-space:nowrap;font-size:14px}.survey-progress progress{width:100%;height:9px;accent-color:#173e32}
+.survey-question{border:0;padding:0;margin:0;min-width:0;animation:rise .35s both}.survey-question legend,.survey-card h3{font:clamp(24px,3vw,38px)/1.15 Georgia,serif;margin-bottom:15px}
+.survey-question label{display:flex;align-items:center;gap:12px;margin:8px 0;padding:10px 13px;border:1px solid #e1d7c6;cursor:pointer;transition:background .2s,border-color .2s}.survey-question label:hover,.survey-question label:has(input:checked){background:#e8ede6;border-color:#173e32}.survey-question input{accent-color:#173e32}
+.survey-actions{display:flex;gap:12px;justify-content:space-between;margin-top:14px}.survey-actions button{border:1px solid #173e32;padding:9px 16px;color:#173e32;background:transparent}.survey-actions button:disabled{opacity:.45;cursor:default}.survey textarea{width:100%;padding:12px;border:1px solid #e1d7c6;background:white;color:#302219;font:inherit;resize:vertical}#survey-error{color:#852e25}
 .reveal-ready{opacity:0;transform:translateY(20px);transition:opacity .65s,transform .65s}.reveal-ready.is-visible{opacity:1;transform:translateY(0)}
-@media(max-width:650px){.survey-intro{grid-template-columns:1fr}.survey figure{max-width:320px}.survey iframe{height:2050px}}
+@media(max-width:650px){.survey-intro{grid-template-columns:1fr}.survey figure{max-width:320px}}
 @media(prefers-reduced-motion:reduce){.reveal-ready{opacity:1;transform:none}}
 </style></head>
 <body><a class="skip" href="#collection">Skip to collection</a>
@@ -16,24 +18,61 @@
 <section id="collection" class="collection"><div class="heading"><div><span class="eyebrow">Explore La Tajori</span><h2>The collection</h2></div><p>Find a coordinated set or earrings that make the outfit.</p></div>
 <div class="filters" aria-label="Filter the collection"><button aria-pressed="true" data-filter="all">All pieces</button><button aria-pressed="false" data-filter="set">Necklace sets</button><button aria-pressed="false" data-filter="earrings">Earrings</button><button aria-pressed="false" data-filter="accent">Other pieces</button></div>
 <p class="sr-only" id="results" aria-live="polite"></p><div class="grid" id="grid"></div><noscript>Turn on JavaScript to browse the collection.</noscript></section>
-<section id="occasion" class="occasion"><img src="2253.jpg" alt="Blush and clear necklace with matching drop earrings" loading="lazy"><div><span class="eyebrow">The Occasion Edit</span><h2>What’s the plan?</h2><div class="styles"><button aria-pressed="true" data-look="0">Wedding</button><button aria-pressed="false" data-look="1">Dinner</button><button aria-pressed="false" data-look="2">Celebration</button></div><p id="look-copy" aria-live="polite">Let a coordinated set do the work. Pair it with a solid-color dress and pull your hair back to show the earrings.</p><a class="button" href="#collection">See the pieces <span aria-hidden="true">↗</span></a></div></section><section class="survey" id="survey" aria-labelledby="survey-title"><div class="survey-intro"><figure><img src="2949.jpg" alt="Featured green triangle necklace and matching earrings" loading="lazy"></figure><div><span class="eyebrow">One-minute DECA survey</span><h2 id="survey-title">What would you wear?</h2><p>Look at the Green Triangle Set, then tell us what would help you decide whether to buy it. The survey asks six questions and collects no names or email addresses.</p><details id="survey-disclosure"><summary class="button">Take the survey <span aria-hidden="true">↓</span></summary></details><p><a href="https://docs.google.com/forms/d/e/1FAIpQLSdJQTVQshOpFjqRZlmm4CyDgzlhnkRE9GYhGwn1NjJbUGFZ-A/viewform" target="_blank" rel="noopener">Open in Google Forms ↗</a></p></div></div><div id="survey-frame" hidden></div></section></main>
+<section id="occasion" class="occasion"><img src="2253.jpg" alt="Blush and clear necklace with matching drop earrings" loading="lazy"><div><span class="eyebrow">The Occasion Edit</span><h2>What’s the plan?</h2><div class="styles"><button aria-pressed="true" data-look="0">Wedding</button><button aria-pressed="false" data-look="1">Dinner</button><button aria-pressed="false" data-look="2">Celebration</button></div><p id="look-copy" aria-live="polite">Let a coordinated set do the work. Pair it with a solid-color dress and pull your hair back to show the earrings.</p><a class="button" href="#collection">See the pieces <span aria-hidden="true">↗</span></a></div></section><section class="survey" id="survey" aria-labelledby="survey-title"><div class="survey-intro"><figure><img src="2949.jpg" alt="Featured green triangle necklace and matching earrings" loading="lazy"></figure><div><span class="eyebrow">One-minute DECA survey</span><h2 id="survey-title">What would you wear?</h2><p>Look at the Green Triangle Set, then answer six questions. At the end, copy your answers and send them to the person who shared this survey.</p><button type="button" class="button" id="survey-start">Take the survey <span aria-hidden="true">↓</span></button></div></div><div class="survey-card" id="survey-panel" hidden><form id="native-survey"><div class="survey-progress"><span id="survey-step"></span><progress id="survey-progress" max="6" value="1" aria-label="Survey progress"></progress></div><fieldset class="survey-question" data-step="0"><legend tabindex="-1">What is your age range?</legend><label><input type="radio" name="q0" value="Under 18"><span>Under 18</span></label><label><input type="radio" name="q0" value="18–24"><span>18–24</span></label><label><input type="radio" name="q0" value="25–34"><span>25–34</span></label><label><input type="radio" name="q0" value="35 or older"><span>35 or older</span></label><label><input type="radio" name="q0" value="Prefer not to say"><span>Prefer not to say</span></label></fieldset><fieldset class="survey-question" data-step="1" hidden><legend tabindex="-1">When did you last buy occasion or gift jewelry?</legend><label><input type="radio" name="q1" value="In the past month"><span>In the past month</span></label><label><input type="radio" name="q1" value="In the past year"><span>In the past year</span></label><label><input type="radio" name="q1" value="More than a year ago"><span>More than a year ago</span></label><label><input type="radio" name="q1" value="Never"><span>Never</span></label></fieldset><fieldset class="survey-question" data-step="2" hidden><legend tabindex="-1">Where do you usually discover jewelry brands?</legend><label><input type="radio" name="q2" value="TikTok"><span>TikTok</span></label><label><input type="radio" name="q2" value="Instagram"><span>Instagram</span></label><label><input type="radio" name="q2" value="Friends or family"><span>Friends or family</span></label><label><input type="radio" name="q2" value="In person"><span>In person</span></label><label><input type="radio" name="q2" value="Somewhere else"><span>Somewhere else</span></label></fieldset><fieldset class="survey-question" data-step="3" hidden><legend tabindex="-1">What would you pay for the set shown above?</legend><label><input type="radio" name="q3" value="Under $50"><span>Under $50</span></label><label><input type="radio" name="q3" value="$50–$69"><span>$50–$69</span></label><label><input type="radio" name="q3" value="$70–$89"><span>$70–$89</span></label><label><input type="radio" name="q3" value="$90 or more"><span>$90 or more</span></label><label><input type="radio" name="q3" value="I would not buy it"><span>I would not buy it</span></label></fieldset><fieldset class="survey-question" data-step="4" hidden><legend tabindex="-1">What would you want to know before buying?</legend><label><input type="radio" name="q4" value="Materials"><span>Materials</span></label><label><input type="radio" name="q4" value="Size and fit"><span>Size and fit</span></label><label><input type="radio" name="q4" value="How it looks with an outfit"><span>How it looks with an outfit</span></label><label><input type="radio" name="q4" value="Delivery and returns"><span>Delivery and returns</span></label><label><input type="radio" name="q4" value="Something else"><span>Something else</span></label></fieldset><fieldset class="survey-question" data-step="5" hidden><legend tabindex="-1">What would help you decide whether to buy?</legend><label><input type="radio" name="q5" value="A try-on video"><span>A try-on video</span></label><label><input type="radio" name="q5" value="Close-up photos"><span>Close-up photos</span></label><label><input type="radio" name="q5" value="A pop-up visit"><span>A pop-up visit</span></label><label><input type="radio" name="q5" value="A creator review"><span>A creator review</span></label><label><input type="radio" name="q5" value="Something else"><span>Something else</span></label></fieldset><p id="survey-error" role="alert"></p><div class="survey-actions"><button type="button" id="survey-back">Back</button><button type="submit" id="survey-next">Next</button></div></form><div id="survey-result" hidden><h3 tabindex="-1">Your answers are ready</h3><p>Copy your answers and paste them into a message to the person who sent you the survey. Your answers are only sent when you share them.</p><textarea readonly aria-label="Your survey answers" id="survey-summary" rows="8"></textarea><div class="survey-actions"><button type="button" id="survey-edit">Edit answers</button><button type="button" id="survey-copy">Copy answers</button></div><p id="survey-status" role="status"></p></div></div></section></main>
 <footer><a href="#" aria-label="Back to top"><img src="logo.png" alt="La Tajori" width="72" height="72"></a><a href="#collection">Collection</a><a href="#occasion">The Occasion Edit</a></footer>
 <dialog id="detail" aria-labelledby="detail-name"><div class="detail-image"><img id="detail-photo" alt=""></div><div class="detail-copy"><button class="close" aria-label="Close product details">×</button><span class="eyebrow" id="detail-type"></span><h2 id="detail-name"></h2><p id="detail-desc"></p><div class="detail-nav"><button id="previous" aria-label="Previous piece">←</button><span id="position" aria-live="polite"></span><button id="next" aria-label="Next piece">→</button></div></div></dialog><script>
-const surveyDisclosure=document.querySelector('#survey-disclosure');
-const frameBox=document.querySelector('#survey-frame');
-surveyDisclosure.addEventListener('toggle',()=>{
- frameBox.hidden=!surveyDisclosure.open;
- if(surveyDisclosure.open&&!frameBox.firstElementChild){
-  const frame=document.createElement('iframe');
-  frame.title='La Tajori Shopper Survey';
-  frame.src='https://docs.google.com/forms/d/e/1FAIpQLSdJQTVQshOpFjqRZlmm4CyDgzlhnkRE9GYhGwn1NjJbUGFZ-A/viewform?embedded=true';
-  frameBox.append(frame);
+const surveyPanel=document.querySelector('#survey-panel');
+const surveyForm=document.querySelector('#native-survey');
+const surveyQuestions=[...surveyForm.querySelectorAll('fieldset')];
+const surveyResult=document.querySelector('#survey-result');
+const surveySummary=document.querySelector('#survey-summary');
+const surveyError=document.querySelector('#survey-error');
+let questionIndex=0;
+function showQuestion(i){
+ questionIndex=i;
+ surveyQuestions.forEach((question,index)=>question.hidden=index!==i);
+ document.querySelector('#survey-step').textContent='Question '+(i+1)+' of '+surveyQuestions.length;
+ document.querySelector('#survey-progress').value=i+1;
+ document.querySelector('#survey-back').disabled=i===0;
+ document.querySelector('#survey-next').textContent=i===surveyQuestions.length-1?'Review answers':'Next';
+ surveyError.textContent='';
+ surveyQuestions[i].querySelector('legend').focus({preventScroll:true});
+}
+document.querySelector('#survey-start').onclick=()=>{
+ if(surveyPanel.hidden){surveyPanel.hidden=false;showQuestion(0);}
+ surveyPanel.scrollIntoView({block:'start'});
+};
+document.querySelector('#survey-back').onclick=()=>{if(questionIndex>0)showQuestion(questionIndex-1);};
+surveyForm.addEventListener('change',()=>{surveyError.textContent='';});
+surveyForm.addEventListener('submit',event=>{
+ event.preventDefault();
+ if(!surveyQuestions[questionIndex].querySelector('input:checked')){
+  surveyError.textContent='Choose an answer to continue.';
+  surveyQuestions[questionIndex].querySelector('input').focus();
+  return;
  }
+ if(questionIndex<surveyQuestions.length-1){showQuestion(questionIndex+1);return;}
+ const lines=surveyQuestions.map((question,i)=>(i+1)+'. '+question.querySelector('legend').textContent+' '+question.querySelector('input:checked').value);
+ surveySummary.value=['La Tajori DECA shopper survey',...lines].join('\n');
+ surveyForm.hidden=true;
+ surveyResult.hidden=false;
+ surveyResult.querySelector('h3').focus();
 });
+document.querySelector('#survey-edit').onclick=()=>{
+ surveyResult.hidden=true;
+ surveyForm.hidden=false;
+ document.querySelector('#survey-status').textContent='';
+ showQuestion(0);
+};
+document.querySelector('#survey-copy').onclick=async()=>{
+ const status=document.querySelector('#survey-status');
+ try{await navigator.clipboard.writeText(surveySummary.value);status.textContent='Copied. Paste your answers into a message and send it to your survey contact.';}
+ catch{surveySummary.focus();surveySummary.select();status.textContent='Your answers are selected. Copy them and paste them into a message.';}
+};
 if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
- const revealObserver=new IntersectionObserver((entries,observer)=>{
-  for(const entry of entries)if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target);}
+ const observer=new IntersectionObserver((entries,watcher)=>{
+  for(const entry of entries)if(entry.isIntersecting){entry.target.classList.add('is-visible');watcher.unobserve(entry.target);}
  },{threshold:.12});
- for(const element of document.querySelectorAll('.collection .heading,.occasion>div,.survey-intro')){element.classList.add('reveal-ready');revealObserver.observe(element);}
+ for(const element of document.querySelectorAll('.collection .heading,.occasion>div,.survey-intro')){element.classList.add('reveal-ready');observer.observe(element);}
 }
 </script></body></html>
